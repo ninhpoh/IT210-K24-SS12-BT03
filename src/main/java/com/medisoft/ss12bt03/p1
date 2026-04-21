@@ -1,0 +1,4 @@
+application.properties thay vì viết cứng trong code mang lại nhiều lợi ích:
+- Tách biệt cấu hình và logic: Code tập trung vào xử lý nghiệp vụ, còn thông số cấu hình nằm ngoài, dễ quản lý.
+- Dễ bảo trì: Khi bệnh viện đổi tên hoặc hotline, chỉ cần sửa một dòng trong file cấu hình, không phải tìm và thay ở nhiều file Java.
+

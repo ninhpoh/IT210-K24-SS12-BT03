@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1 th:text="'Chao mung ' + ${hospitalName}"></h1>
+
+<p><strong>Name:</strong> <span th:text="${hospitalName}"></span></p>
+<p><strong>Hotline:</strong> <span th:text="${hospitalHotline}"></span></p>
+<p><strong>Database IP:</strong> <span th:text="${hospitalDbIp}"></span></p>
+</body>
+</html>
